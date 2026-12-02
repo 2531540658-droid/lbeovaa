@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu | Lê Gia Bảo</title>
+    <script>
+        if (localStorage.getItem('theme') === 'light') {
+            document.documentElement.setAttribute('data-theme', 'light');
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">&lt;<span>GiaBao</span> /&gt;</a>
+
+            <nav id="mainNav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="about.html" class="active">Giới thiệu</a></li>
+                    <li><a href="projects.html">Dự án</a></li>
+                    <li><a href="contact.html">Liên hệ</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="themeToggle" class="theme-toggle" type="button">☀️ <span>Sáng</span></button>
+                <button id="menuToggle" class="menu-toggle" type="button" aria-label="Mở menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// Về bản thân</span>
+                <h1 class="section-title">Giới thiệu về Lê Gia Bảo</h1>
+                <p class="section-subtitle">
+                    Sinh viên ngành Công nghệ thông tin tại Học viện Hàng không Việt Nam, đang trau dồi đa nền tảng từ lập trình cơ bản đến phát triển web và cơ sở dữ liệu.
+                </p>
+            </div>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h3>Hành trình &amp; Định hướng</h3>
+                    <p style="margin-bottom: 1rem;">
+                        Mình học tập theo hướng nắm chắc nền tảng trước: rèn tư duy logic với <strong>C++</strong> và <strong>Python</strong>,
+                        quản lý dữ liệu bài bản bằng <strong>SQL</strong>, đồng thời thực hành thiết kế giao diện và xây dựng ứng dụng với <strong>Lập trình Web</strong>.
+                    </p>
+                    <p>
+                        Qua các đồ án cá nhân và làm việc nhóm, mục tiêu của mình là viết code sạch, hiểu rõ luồng hoạt động của hệ thống và không ngừng nâng cấp chất lượng từng sản phẩm.
+                    </p>
+                    <div class="tag-list">
+                        <span class="tag">C++</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">HTML / CSS / JS</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Học vấn &amp; Dấu mốc</h3>
+                    <div class="timeline" style="margin-top: 1.2rem;">
+                        <div class="timeline-item">
+                            <span class="timeline-date">Hiện tại</span>
+                            <h4 style="margin: 4px 0;">Học viện Hàng không Việt Nam (VAA)</h4>
+                            <p>Chuyên ngành Công nghệ thông tin. Học tập và thực hành C++, Python, Cơ sở dữ liệu SQL và Lập trình Web.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-date">2026</span>
+                            <h4 style="margin: 4px 0;">Đồ án Hệ thống Quản lý Thư viện</h4>
+                            <p>Phối hợp nhóm xây dựng phần mềm quản lý mượn trả sách, phụ trách code logic C++, thiết kế diagram và viết truy vấn SQL.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <p>&copy; 2026 Lê Gia Bảo. Xây dựng với HTML, CSS &amp; JavaScript.</p>
+            <div class="footer-links">
+                <a href="index.html">Trang chủ</a>
+                <a href="projects.html">Dự án</a>
+                <a href="contact.html">Liên hệ</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+</body>
+</html>

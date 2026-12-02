@@ -2,17 +2,21 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <!-- Thẻ meta quan trọng để giao diện hiển thị tốt trên điện thoại -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hồ sơ cá nhân | Lê Gia Bảo</title>
+    <title>Lê Gia Bảo | Portfolio CNTT</title>
+    <script>
+        if (localStorage.getItem('theme') === 'light') {
+            document.documentElement.setAttribute('data-theme', 'light');
+        }
+    </script>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
     <header>
         <div class="container header-container">
-            <h1>Lê Gia Bảo</h1>
-            <nav>
+            <a href="index.html" class="logo">&lt;<span>GiaBao</span> /&gt;</a>
+
+            <nav id="mainNav">
                 <ul class="nav-links">
                     <li><a href="index.html" class="active">Trang chủ</a></li>
                     <li><a href="about.html">Giới thiệu</a></li>
@@ -20,28 +24,156 @@
                     <li><a href="contact.html">Liên hệ</a></li>
                 </ul>
             </nav>
+
+            <div class="header-actions">
+                <button id="themeToggle" class="theme-toggle" type="button">☀️ <span>Sáng</span></button>
+                <button id="menuToggle" class="menu-toggle" type="button" aria-label="Mở menu">☰</button>
+            </div>
         </div>
     </header>
 
-    <main class="container">
-        <section class="hero">
-            <div class="hero-content">
-                <h2>Xin chào, mình là Sinh viên ngành:Công nghệ thông tin</h2>
-                <p>Đam mê lập trình C++, quản trị cơ sở dữ liệu SQL và xây dựng các hệ thống phần mềm hiệu quả. Chào mừng bạn đến với không gian lưu trữ các dự án học tập của mình tại Học viện Hàng không Việt Nam.</p>
-                <a href="projects.html" class="btn">Xem dự án của mình</a>
+    <main>
+        <section class="container hero">
+            <div>
+                <div class="status-badge">
+                    <span class="status-dot"></span>
+                    Sinh viên CNTT • Học viện Hàng không Việt Nam
+                </div>
+                <h1>Xin chào, mình là <span class="text-gradient">Lê Gia Bảo</span></h1>
+                <p class="hero-desc">
+                    Mình là sinh viên Công nghệ thông tin đang phát triển toàn diện từ <strong>C++</strong>,
+                    <strong>Python</strong>, quản trị cơ sở dữ liệu <strong>SQL</strong> đến <strong>Lập trình Web</strong>,
+                    với mục tiêu xây dựng các sản phẩm phần mềm hiệu quả và chỉn chu.
+                </p>
+
+                <div class="btn-group">
+                    <a href="projects.html" class="btn btn-primary">Xem dự án nổi bật →</a>
+                    <a href="contact.html" class="btn btn-secondary">Kết nối với mình</a>
+                </div>
+
+                <div class="hero-meta">
+                    <div class="meta-item">
+                        <strong>C++ • Python</strong>
+                        <span>Thuật toán &amp; Ứng dụng</span>
+                    </div>
+                    <div class="meta-item">
+                        <strong>SQL • Web</strong>
+                        <span>Dữ liệu &amp; Giao diện</span>
+                    </div>
+                    <div class="meta-item">
+                        <strong>VAA</strong>
+                        <span>Học viện Hàng không VN</span>
+                    </div>
+                </div>
             </div>
-            <div class="hero-image">
-                <!-- Nhớ thêm ảnh avatar.jpg vào thư mục images -->
-                <img src="images/avatar.jpg" alt="Ảnh đại diện của Lê Gia Bảo">
+
+            <div class="hero-image-wrap">
+                <div class="hero-image-card">
+                    <img src="images/avatar.jpg" alt="Ảnh đại diện Lê Gia Bảo">
+                    <div class="floating-chip">C++ • SQL • Python • Web</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// Kỹ năng &amp; Công nghệ</span>
+                    <h2 class="section-title">Nền tảng mình đang học và thực hành</h2>
+                </div>
+
+                <div class="grid-2">
+                    <div class="card">
+                        <div class="card-icon">C++</div>
+                        <h3>Lập trình C++ &amp; Thuật toán</h3>
+                        <p>Rèn luyện tư duy giải quyết vấn đề, cấu trúc dữ liệu, lập trình hướng đối tượng (OOP) và xử lý logic ứng dụng.</p>
+                        <div class="tag-list">
+                            <span class="tag">C++</span>
+                            <span class="tag">OOP</span>
+                            <span class="tag">DSA</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">SQL</div>
+                        <h3>Cơ sở dữ liệu SQL</h3>
+                        <p>Thiết kế mô hình dữ liệu (Diagram/ERD), tổ chức bảng chuẩn hóa và viết truy vấn SQL kết nối với phần mềm.</p>
+                        <div class="tag-list">
+                            <span class="tag">SQL</span>
+                            <span class="tag">ERD / Diagram</span>
+                            <span class="tag">Database</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">PY</div>
+                        <h3>Lập trình Python</h3>
+                        <p>Ứng dụng Python để viết script tự động hóa, xử lý dữ liệu nhanh và xây dựng các công cụ hỗ trợ học tập, thực hành.</p>
+                        <div class="tag-list">
+                            <span class="tag">Python</span>
+                            <span class="tag">Scripting</span>
+                            <span class="tag">Logic</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">WEB</div>
+                        <h3>Lập trình Web</h3>
+                        <p>Xây dựng giao diện web hiện đại, tương thích đa thiết bị (Responsive), hỗ trợ tương tác JS và triển khai trên GitHub Pages.</p>
+                        <div class="tag-list">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// Dự án tiêu biểu</span>
+                    <h2 class="section-title">Sản phẩm học tập gần đây</h2>
+                </div>
+
+                <div class="card project-card">
+                    <div>
+                        <div class="project-top">
+                            <span class="project-type">Đồ án nhóm • Desktop &amp; Database</span>
+                            <span class="tag">2026</span>
+                        </div>
+                        <h3>Hệ thống Quản lý Thư viện</h3>
+                        <p>
+                            Phần mềm hỗ trợ quản lý mượn trả sách và hồ sơ độc giả, kết nối trực tiếp logic xử lý C++ với cơ sở dữ liệu SQL.
+                        </p>
+                        <div class="tag-list">
+                            <span class="tag">C++</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">System Diagram</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <span style="color: var(--text-secondary); font-size: 0.88rem;">Thực hiện cùng: Anh &amp; Thịnh</span>
+                        <a href="projects.html" class="project-link">Xem chi tiết dự án →</a>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <div class="container">
-            <p>&copy; 2026 Lê Gia Bảo. Nguồn ảnh sử dụng từ Unsplash.</p>
+        <div class="container footer-inner">
+            <p>&copy; 2026 Lê Gia Bảo. Xây dựng với HTML, CSS &amp; JavaScript.</p>
+            <div class="footer-links">
+                <a href="about.html">Giới thiệu</a>
+                <a href="projects.html">Dự án</a>
+                <a href="contact.html">Liên hệ</a>
+            </div>
         </div>
     </footer>
 
+    <script src="js/theme.js"></script>
 </body>
 </html>

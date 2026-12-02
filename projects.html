@@ -4,14 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dự án | Lê Gia Bảo</title>
+    <script>
+        if (localStorage.getItem('theme') === 'light') {
+            document.documentElement.setAttribute('data-theme', 'light');
+        }
+    </script>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <!-- Phần header giữ nguyên như các trang khác -->
         <div class="container header-container">
-            <h1>Lê Gia Bảo</h1>
-            <nav>
+            <a href="index.html" class="logo">&lt;<span>GiaBao</span> /&gt;</a>
+
+            <nav id="mainNav">
                 <ul class="nav-links">
                     <li><a href="index.html">Trang chủ</a></li>
                     <li><a href="about.html">Giới thiệu</a></li>
@@ -19,23 +24,102 @@
                     <li><a href="contact.html">Liên hệ</a></li>
                 </ul>
             </nav>
+
+            <div class="header-actions">
+                <button id="themeToggle" class="theme-toggle" type="button">☀️ <span>Sáng</span></button>
+                <button id="menuToggle" class="menu-toggle" type="button" aria-label="Mở menu">☰</button>
+            </div>
         </div>
     </header>
 
-    <main class="container" style="padding: 4rem 0;">
-        <h2>Các dự án nổi bật</h2>
-        <br>
-        <div style="background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 20px;">
-            <h3 style="color: #3498db;">Hệ thống Quản lý Thư viện</h3>
-            <p><strong>Công nghệ:</strong> C++, SQL</p>
-            <p><strong>Mô tả:</strong> Dự án phần mềm quản lý thư viện với các tính năng quản lý mượn trả sách, quản lý độc giả. Trong dự án này, mình làm việc nhóm cùng Anh và Thịnh, tập trung xử lý logic code C++, thiết kế diagram và viết các câu lệnh truy vấn SQL để liên kết cơ sở dữ liệu.</p>
+    <main class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// Danh mục sản phẩm</span>
+                <h1 class="section-title">Các dự án nổi bật</h1>
+                <p class="section-subtitle">
+                    Tổng hợp các đồ án học tập và dự án thực hành về C++, SQL, Python và Lập trình Web.
+                </p>
+            </div>
+
+            <div class="grid-2">
+                <article class="card project-card">
+                    <div>
+                        <div class="project-top">
+                            <span class="project-type">01 • Đồ án nhóm</span>
+                            <span class="tag">Hoàn thành</span>
+                        </div>
+                        <h3>Hệ thống Quản lý Thư viện</h3>
+                        <p>
+                            Phần mềm quản lý nghiệp vụ thư viện gồm mượn/trả sách và quản lý thông tin độc giả, thực hiện cùng Anh và Thịnh.
+                        </p>
+
+                        <ul class="project-highlights">
+                            <li><strong>Xử lý logic:</strong> Lập trình các chức năng cốt lõi bằng C++.</li>
+                            <li><strong>Thiết kế hệ thống:</strong> Xây dựng sơ đồ diagram cho quy trình và cấu trúc dữ liệu.</li>
+                            <li><strong>Cơ sở dữ liệu:</strong> Viết các câu lệnh truy vấn SQL liên kết cơ sở dữ liệu.</li>
+                        </ul>
+
+                        <div class="tag-list">
+                            <span class="tag">C++</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Diagram</span>
+                            <span class="tag">Teamwork</span>
+                        </div>
+                    </div>
+
+                    <div class="project-footer">
+                        <a href="https://github.com/2531540658-droid" target="_blank" rel="noopener" class="project-link">
+                            Xem mã nguồn trên GitHub ↗
+                        </a>
+                    </div>
+                </article>
+
+                <article class="card project-card">
+                    <div>
+                        <div class="project-top">
+                            <span class="project-type">02 • Dự án cá nhân</span>
+                            <span class="tag">Đang phát triển</span>
+                        </div>
+                        <h3>Website Portfolio Cá nhân</h3>
+                        <p>
+                            Trang web giới thiệu bản thân, kỹ năng và các dự án học tập trong quá trình theo học ngành CNTT, hỗ trợ chế độ Sáng/Tối và hiển thị chuẩn trên di động.
+                        </p>
+
+                        <ul class="project-highlights">
+                            <li><strong>Giao diện:</strong> Hệ thống Dark/Light Mode lưu bằng LocalStorage.</li>
+                            <li><strong>Cấu trúc:</strong> Tổ chức rõ ràng theo 4 trang độc lập, triển khai trực tiếp trên GitHub Pages.</li>
+                        </ul>
+
+                        <div class="tag-list">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">GitHub Pages</span>
+                        </div>
+                    </div>
+
+                    <div class="project-footer">
+                        <a href="https://2531540658-droid.github.io/lbeovaa/" target="_blank" rel="noopener" class="project-link">
+                            Xem trực tuyến ↗
+                        </a>
+                    </div>
+                </article>
+            </div>
         </div>
     </main>
 
     <footer>
-        <div class="container">
-            <p>&copy; 2026 Lê Gia Bảo.</p>
+        <div class="container footer-inner">
+            <p>&copy; 2026 Lê Gia Bảo. Xây dựng với HTML, CSS &amp; JavaScript.</p>
+            <div class="footer-links">
+                <a href="index.html">Trang chủ</a>
+                <a href="about.html">Giới thiệu</a>
+                <a href="contact.html">Liên hệ</a>
+            </div>
         </div>
     </footer>
+
+    <script src="js/theme.js"></script>
 </body>
 </html>
