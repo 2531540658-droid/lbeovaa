@@ -1,179 +1,177 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lê Gia Bảo | Portfolio CNTT</title>
-    <script>
-        if (localStorage.getItem('theme') === 'light') {
-            document.documentElement.setAttribute('data-theme', 'light');
-        }
-    </script>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeBao — Lê Gia Bảo | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-    <header>
-        <div class="container header-container">
-            <a href="index.html" class="logo">&lt;<span>GiaBao</span> /&gt;</a>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">LeBao</a>
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Trang chủ</a></li>
+          <li><a href="about.html">Giới thiệu</a></li>
+          <li><a href="projects.html">Dự án</a></li>
+          <li><a href="contact.html">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-            <nav id="mainNav">
-                <ul class="nav-links">
-                    <li><a href="index.html" class="active">Trang chủ</a></li>
-                    <li><a href="about.html">Giới thiệu</a></li>
-                    <li><a href="projects.html">Dự án</a></li>
-                    <li><a href="contact.html">Liên hệ</a></li>
-                </ul>
-            </nav>
+  <main>
+    <section class="band-white hero-section">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Portfolio cá nhân</span>
+          <h1 class="hero-title">Lê Gia Bảo</h1>
+          <p class="lead-copy">
+            Sinh viên Công nghệ thông tin định hướng phát triển giao diện web hiện đại, tối ưu trải nghiệm người dùng và xây dựng sản phẩm gọn gàng, thực tế.
+          </p>
 
-            <div class="header-actions">
-                <button id="themeToggle" class="theme-toggle" type="button">☀️ <span>Sáng</span></button>
-                <button id="menuToggle" class="menu-toggle" type="button" aria-label="Mở menu">☰</button>
-            </div>
-        </div>
-    </header>
+          <div class="cta-group">
+            <a href="projects.html" class="btn btn-primary">Xem dự án</a>
+            <a href="contact.html" class="btn btn-secondary">Liên hệ với tôi</a>
+          </div>
 
-    <main>
-        <section class="container hero">
+          <div class="hero-stats">
             <div>
-                <div class="status-badge">
-                    <span class="status-dot"></span>
-                    Sinh viên CNTT • Học viện Hàng không Việt Nam
-                </div>
-                <h1>Xin chào, mình là <span class="text-gradient">Lê Gia Bảo</span></h1>
-                <p class="hero-desc">
-                    Mình là sinh viên Công nghệ thông tin đang phát triển toàn diện từ <strong>C++</strong>,
-                    <strong>Python</strong>, quản trị cơ sở dữ liệu <strong>SQL</strong> đến <strong>Lập trình Web</strong>,
-                    với mục tiêu xây dựng các sản phẩm phần mềm hiệu quả và chỉn chu.
-                </p>
-
-                <div class="btn-group">
-                    <a href="projects.html" class="btn btn-primary">Xem dự án nổi bật →</a>
-                    <a href="contact.html" class="btn btn-secondary">Kết nối với mình</a>
-                </div>
-
-                <div class="hero-meta">
-                    <div class="meta-item">
-                        <strong>C++ • Python</strong>
-                        <span>Thuật toán &amp; Ứng dụng</span>
-                    </div>
-                    <div class="meta-item">
-                        <strong>SQL • Web</strong>
-                        <span>Dữ liệu &amp; Giao diện</span>
-                    </div>
-                    <div class="meta-item">
-                        <strong>VAA</strong>
-                        <span>Học viện Hàng không VN</span>
-                    </div>
-                </div>
+              <div class="stat-value">3+</div>
+              <div class="stat-label">Dự án cá nhân</div>
             </div>
-
-            <div class="hero-image-wrap">
-                <div class="hero-image-card">
-                    <img src="images/avatar.jpg" alt="Ảnh đại diện Lê Gia Bảo">
-                    <div class="floating-chip">C++ • SQL • Python • Web</div>
-                </div>
+            <div>
+              <div class="stat-value">Web Dev</div>
+              <div class="stat-label">HTML · CSS · JS</div>
             </div>
-        </section>
-
-        <section class="section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">// Kỹ năng &amp; Công nghệ</span>
-                    <h2 class="section-title">Nền tảng mình đang học và thực hành</h2>
-                </div>
-
-                <div class="grid-2">
-                    <div class="card">
-                        <div class="card-icon">C++</div>
-                        <h3>Lập trình C++ &amp; Thuật toán</h3>
-                        <p>Rèn luyện tư duy giải quyết vấn đề, cấu trúc dữ liệu, lập trình hướng đối tượng (OOP) và xử lý logic ứng dụng.</p>
-                        <div class="tag-list">
-                            <span class="tag">C++</span>
-                            <span class="tag">OOP</span>
-                            <span class="tag">DSA</span>
-                        </div>
-                    </div>
-
-                    <div class="card">
-                        <div class="card-icon">SQL</div>
-                        <h3>Cơ sở dữ liệu SQL</h3>
-                        <p>Thiết kế mô hình dữ liệu (Diagram/ERD), tổ chức bảng chuẩn hóa và viết truy vấn SQL kết nối với phần mềm.</p>
-                        <div class="tag-list">
-                            <span class="tag">SQL</span>
-                            <span class="tag">ERD / Diagram</span>
-                            <span class="tag">Database</span>
-                        </div>
-                    </div>
-
-                    <div class="card">
-                        <div class="card-icon">PY</div>
-                        <h3>Lập trình Python</h3>
-                        <p>Ứng dụng Python để viết script tự động hóa, xử lý dữ liệu nhanh và xây dựng các công cụ hỗ trợ học tập, thực hành.</p>
-                        <div class="tag-list">
-                            <span class="tag">Python</span>
-                            <span class="tag">Scripting</span>
-                            <span class="tag">Logic</span>
-                        </div>
-                    </div>
-
-                    <div class="card">
-                        <div class="card-icon">WEB</div>
-                        <h3>Lập trình Web</h3>
-                        <p>Xây dựng giao diện web hiện đại, tương thích đa thiết bị (Responsive), hỗ trợ tương tác JS và triển khai trên GitHub Pages.</p>
-                        <div class="tag-list">
-                            <span class="tag">HTML5</span>
-                            <span class="tag">CSS3</span>
-                            <span class="tag">JavaScript</span>
-                            <span class="tag">GitHub</span>
-                        </div>
-                    </div>
-                </div>
+            <div>
+              <div class="stat-value">Sẵn sàng</div>
+              <div class="stat-label">Thực tập &amp; học hỏi</div>
             </div>
-        </section>
-
-        <section class="section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">// Dự án tiêu biểu</span>
-                    <h2 class="section-title">Sản phẩm học tập gần đây</h2>
-                </div>
-
-                <div class="card project-card">
-                    <div>
-                        <div class="project-top">
-                            <span class="project-type">Đồ án nhóm • Desktop &amp; Database</span>
-                            <span class="tag">2026</span>
-                        </div>
-                        <h3>Hệ thống Quản lý Thư viện</h3>
-                        <p>
-                            Phần mềm hỗ trợ quản lý mượn trả sách và hồ sơ độc giả, kết nối trực tiếp logic xử lý C++ với cơ sở dữ liệu SQL.
-                        </p>
-                        <div class="tag-list">
-                            <span class="tag">C++</span>
-                            <span class="tag">SQL</span>
-                            <span class="tag">System Diagram</span>
-                        </div>
-                    </div>
-                    <div class="project-footer">
-                        <span style="color: var(--text-secondary); font-size: 0.88rem;">Thực hiện cùng: Anh &amp; Thịnh</span>
-                        <a href="projects.html" class="project-link">Xem chi tiết dự án →</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container footer-inner">
-            <p>&copy; 2026 Lê Gia Bảo. Xây dựng với HTML, CSS &amp; JavaScript.</p>
-            <div class="footer-links">
-                <a href="about.html">Giới thiệu</a>
-                <a href="projects.html">Dự án</a>
-                <a href="contact.html">Liên hệ</a>
-            </div>
+          </div>
         </div>
-    </footer>
 
-    <script src="js/theme.js"></script>
+        <div class="portrait-column">
+          <div class="portrait-frame">
+            <img src="images/avatar.jpg" alt="Ảnh chân dung Lê Gia Bảo" />
+          </div>
+          <div class="portrait-caption">
+            <div class="portrait-name">Lê Gia Bảo</div>
+            <div class="portrait-meta">Sinh viên CNTT · Hồ Chí Minh, Việt Nam</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-parchment">
+      <div class="container">
+        <span class="eyebrow">Tổng quan</span>
+        <h2 class="section-title">Đôi nét về tôi</h2>
+        <p class="section-lead">
+          Tập trung vào nền tảng web chắc chắn, bố cục mạch lạc và trải nghiệm mượt mà trên mọi thiết bị.
+        </p>
+
+        <div class="grid-3">
+          <article class="apple-card">
+            <div>
+              <div class="card-kicker">Giao diện web</div>
+              <h3 class="card-title">Thiết kế tinh gọn</h3>
+              <p class="card-body">
+                Xây dựng giao diện rõ ràng, phân cấp thông tin hợp lý và ưu tiên tốc độ hiển thị cho người dùng cuối.
+              </p>
+            </div>
+          </article>
+
+          <article class="apple-card">
+            <div>
+              <div class="card-kicker">Kỹ thuật</div>
+              <h3 class="card-title">Mã nguồn sạch sẽ</h3>
+              <p class="card-body">
+                Sử dụng HTML ngữ nghĩa, CSS tổ chức có hệ thống và JavaScript cơ bản dễ bảo trì, dễ mở rộng.
+              </p>
+            </div>
+          </article>
+
+          <article class="apple-card">
+            <div>
+              <div class="card-kicker">Định hướng</div>
+              <h3 class="card-title">Học hỏi thực tế</h3>
+              <p class="card-body">
+                Không ngừng rèn luyện qua các sản phẩm cá nhân và sẵn sàng tham gia môi trường thực tập chuyên nghiệp.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-action">
+          <a href="about.html" class="text-link">Tìm hiểu thêm về tôi</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-white">
+      <div class="container">
+        <span class="eyebrow">Dự án tiêu biểu</span>
+        <h2 class="section-title">Sản phẩm gần đây</h2>
+        <p class="section-lead">
+          Một vài dự án web cá nhân mình đã thực hiện để rèn luyện kỹ năng bố cục, thiết kế và tương tác.
+        </p>
+
+        <div class="grid-2">
+          <article class="apple-card">
+            <div>
+              <div class="card-kicker">Web Cá Nhân</div>
+              <h3 class="card-title">Website Portfolio LeBao</h3>
+              <p class="card-body">
+                Trang giới thiệu bản thân đa trang theo phong cách tối giản, tương thích đầy đủ từ máy tính đến điện thoại.
+              </p>
+              <div class="chip-list">
+                <span class="chip">HTML5</span>
+                <span class="chip">CSS3</span>
+                <span class="chip">GitHub Pages</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <a href="projects.html" class="text-link">Xem chi tiết</a>
+            </div>
+          </article>
+
+          <article class="apple-card">
+            <div>
+              <div class="card-kicker">Giao diện sản phẩm</div>
+              <h3 class="card-title">Landing Page Tối Giản</h3>
+              <p class="card-body">
+                Thiết kế trang giới thiệu sản phẩm tập trung vào hình ảnh, khoảng trắng và tỷ lệ chữ dễ đọc.
+              </p>
+              <div class="chip-list">
+                <span class="chip">Responsive</span>
+                <span class="chip">UI Design</span>
+                <span class="chip">Flexbox &amp; Grid</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <a href="projects.html" class="text-link">Xem tất cả dự án</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 LeBao. Xây dựng bằng HTML &amp; CSS thuần.</p>
+      <div class="footer-links">
+        <a href="index.html">Trang chủ</a>
+        <a href="about.html">Giới thiệu</a>
+        <a href="projects.html">Dự án</a>
+        <a href="contact.html">Liên hệ</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

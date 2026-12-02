@@ -1,126 +1,103 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Liên Hệ | Lê Gia Bảo</title>
-    <script>
-        if (localStorage.getItem('theme') === 'light') {
-            document.documentElement.setAttribute('data-theme', 'light');
-        }
-    </script>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liên hệ — LeBao</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-    <header>
-        <div class="container header-container">
-            <a href="index.html" class="logo">&lt;<span>GiaBao</span> /&gt;</a>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">LeBao</a>
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-links">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="about.html">Giới thiệu</a></li>
+          <li><a href="projects.html">Dự án</a></li>
+          <li><a href="contact.html" class="active">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-            <nav id="mainNav">
-                <ul class="nav-links">
-                    <li><a href="index.html">Trang chủ</a></li>
-                    <li><a href="about.html">Giới thiệu</a></li>
-                    <li><a href="projects.html">Dự án</a></li>
-                    <li><a href="contact.html" class="active">Liên hệ</a></li>
-                </ul>
-            </nav>
+  <main>
+    <section class="band-white">
+      <div class="container">
+        <span class="eyebrow">Liên hệ</span>
+        <h1 class="page-title">Kết nối với Lê Gia Bảo</h1>
+        <p class="lead-copy">
+          Nếu bạn có câu hỏi, muốn trao đổi về dự án hoặc cơ hội thực tập, đừng ngại nhắn cho mình qua các kênh bên dưới.
+        </p>
+      </div>
+    </section>
 
-            <div class="header-actions">
-                <button id="themeToggle" class="theme-toggle" type="button">☀️ <span>Sáng</span></button>
-                <button id="menuToggle" class="menu-toggle" type="button" aria-label="Mở menu">☰</button>
+    <section class="band-parchment">
+      <div class="container contact-grid">
+        <div class="contact-stack">
+          <div class="apple-card">
+            <div class="card-kicker">GitHub</div>
+            <h2 class="card-title">2531540658-droid</h2>
+            <p class="card-body">Nơi lưu trữ các dự án cá nhân và mã nguồn học tập của mình.</p>
+            <div class="card-footer">
+              <a href="https://github.com/2531540658-droid" target="_blank" rel="noopener" class="text-link">Mở trang GitHub</a>
             </div>
+          </div>
+
+          <div class="apple-card">
+            <div class="card-kicker">Email</div>
+            <h2 class="card-title">legia.bao@example.com</h2>
+            <p class="card-body">Bạn có thể đổi lại đúng địa chỉ email thật của bạn ở dòng trên.</p>
+          </div>
+
+          <div class="apple-card">
+            <div class="card-kicker">Địa điểm</div>
+            <h2 class="card-title">Hồ Chí Minh, Việt Nam</h2>
+            <p class="card-body">Sẵn sàng làm việc trực tiếp hoặc trao đổi từ xa.</p>
+          </div>
         </div>
-    </header>
 
-    <main class="section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">// Liên hệ</span>
-                <h1 class="section-title">Kết nối với mình</h1>
-                <p class="section-subtitle">
-                    Nếu bạn muốn trao đổi về học tập, đồ án nhóm hoặc các dự án C++, Python, SQL hay Web, cứ liên hệ với mình qua các kênh bên dưới nhé.
-                </p>
+        <div class="apple-card">
+          <div class="card-kicker">Gửi lời nhắn</div>
+          <h2 class="card-title">Tin nhắn trực tiếp</h2>
+
+          <form action="mailto:legia.bao@example.com" method="post" enctype="text/plain" style="margin-top: 16px;">
+            <div class="form-group">
+              <label for="name" class="form-label">Họ và tên</label>
+              <input id="name" name="name" type="text" class="form-input" placeholder="Nhập tên của bạn" required />
             </div>
 
-            <div class="grid-2">
-                <div>
-                    <a href="mailto:2531540658@vaa.edu.vn" class="contact-item">
-                        <div class="card-icon" style="margin: 0;">@</div>
-                        <div>
-                            <div class="contact-label">Email</div>
-                            <div class="contact-value">2531540658@vaa.edu.vn</div>
-                        </div>
-                    </a>
-
-                    <a href="https://github.com/2531540658-droid" target="_blank" rel="noopener" class="contact-item">
-                        <div class="card-icon" style="margin: 0;">GH</div>
-                        <div>
-                            <div class="contact-label">GitHub</div>
-                            <div class="contact-value">github.com/2531540658-droid</div>
-                        </div>
-                    </a>
-
-                    <a href="https://www.facebook.com/share/17b9DPR956/?mibextid=wwXIfr" target="_blank" rel="noopener" class="contact-item">
-                        <div class="card-icon" style="margin: 0;">FB</div>
-                        <div>
-                            <div class="contact-label">Facebook</div>
-                            <div class="contact-value">facebook.com/giabao.it</div>
-                        </div>
-                    </a>
-
-                    <div class="contact-item">
-                        <div class="card-icon" style="margin: 0;">VAA</div>
-                        <div>
-                            <div class="contact-label">Đơn vị học tập</div>
-                            <div class="contact-value">Học viện Hàng không Việt Nam</div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <h3 style="margin-bottom: 1.2rem;">Gửi tin nhắn nhanh</h3>
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <label for="name">Họ và tên</label>
-                            <input type="text" id="name" class="form-control" placeholder="Nhập tên của bạn" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email của bạn</label>
-                            <input type="email" id="email" class="form-control" placeholder="ban@email.com" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Nội dung</label>
-                            <textarea id="message" class="form-control" placeholder="Chào Bảo, mình muốn trao đổi về..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary" style="width: 100%;">Gửi qua ứng dụng Email</button>
-                    </form>
-                </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email</label>
+              <input id="email" name="email" type="email" class="form-input" placeholder="ban@example.com" required />
             </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Nội dung</label>
+              <textarea id="message" name="message" class="form-textarea" placeholder="Nhập nội dung muốn trao đổi..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Gửi tin nhắn</button>
+            <p class="form-note">Mình thường phản hồi trong vòng 24 giờ.</p>
+          </form>
         </div>
-    </main>
+      </div>
+    </section>
+  </main>
 
-    <footer>
-        <div class="container footer-inner">
-            <p>&copy; 2026 Lê Gia Bảo. Xây dựng với HTML, CSS &amp; JavaScript.</p>
-            <div class="footer-links">
-                <a href="index.html">Trang chủ</a>
-                <a href="about.html">Giới thiệu</a>
-                <a href="projects.html">Dự án</a>
-            </div>
-        </div>
-    </footer>
-
-    <script src="js/theme.js"></script>
-    <script>
-        document.getElementById('contactForm').addEventListener('submit', function (e) {
-            e.preventDefault();
-            const name = document.getElementById('name').value.trim();
-            const email = document.getElementById('email').value.trim();
-            const message = document.getElementById('message').value.trim();
-            const subject = encodeURIComponent('Liên hệ từ Portfolio - ' + name);
-            const body = encodeURIComponent('Người gửi: ' + name + ' (' + email + ')\n\nNội dung:\n' + message);
-            window.location.href = 'mailto:2531540658@vaa.edu.vn?subject=' + subject + '&body=' + body;
-        });
-    </script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 LeBao. Xây dựng bằng HTML &amp; CSS thuần.</p>
+      <div class="footer-links">
+        <a href="index.html">Trang chủ</a>
+        <a href="about.html">Giới thiệu</a>
+        <a href="projects.html">Dự án</a>
+        <a href="contact.html">Liên hệ</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
